@@ -13,6 +13,26 @@
 
 const containsDuplicate = (nums) => {
   //write your code here
+  let s = {}
+for (let i =0; i < nums.length; i++){
+  if (s[nums[i]]){
+    s[nums[i]]++
+  } else {
+     s[nums[i]] = 1
+  }
+} 
+for (let i =0; i < nums.length; i ++){
+  if (s[nums[i]]++){
+    return true
+ } else if (s[nums[i]] = 1){  
+      return false 
+  }
+  // I tried else if with so many diffrerte things such as empty strings, just string, num. But it still didn't work.
+  // I don't know why it's not working for false statment. 
+  
+  // I used -1 to get the last element in an array:
+return -1 
+}
 };
 
 // Export the function for testing
